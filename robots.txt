@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://assemblyarcade.github.io/gladio-mori-mod-manager/sitemap.xml
